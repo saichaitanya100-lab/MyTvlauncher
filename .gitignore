@@ -1,0 +1,16 @@
+# Build artifacts
+build/
+*.apk
+*.aab
+*.dex
+
+# Signing keys (NEVER commit your keystore!)
+*.keystore
+*.jks
+
+# Local toolchain / OS files
+toolchain/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
